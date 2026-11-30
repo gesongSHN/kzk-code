@@ -1,0 +1,1 @@
+<template><h2 class="page-title">个人中心</h2><div class="panel">个人资料由公司 SSO 用户服务提供，本地只维护用户映射和角色。</div></template>

@@ -1,0 +1,30 @@
+
+# 前端依赖
+node_modules/
+dist/
+
+# 后端编译文件
+target/
+
+# IDE 配置
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量及敏感配置
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# 日志
+*.log
+
+# 临时文件
+tmp/
+temp/

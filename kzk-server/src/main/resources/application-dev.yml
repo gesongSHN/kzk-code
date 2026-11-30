@@ -1,0 +1,5 @@
+# 本地开发专用配置。通过 --spring.profiles.active=dev 启用。
+spring:
+  config:
+    activate:
+      on-profile: dev

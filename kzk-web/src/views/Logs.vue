@@ -1,0 +1,1 @@
+<template><h2 class="page-title">日志管理</h2><div class="panel">日志页面预留。登录日志和操作日志将在接入真实认证及审计拦截器后启用。</div></template>
